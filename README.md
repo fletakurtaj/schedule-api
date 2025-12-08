@@ -21,7 +21,7 @@ Built as a backend portfolio project demonstrating real engineering skills, stru
 
 ✔️ Ready for integration with React / Next.js
 
-✔️ Easy to deploy to Render, Railway, Fly.io, or Heroku alternatives
+✔️ Deployable to Render, Railway, Fly.io, etc.
 
 🛠️ Tech Stack
 
@@ -31,7 +31,7 @@ Rails: 7.1.x (API mode)
 
 Database: PostgreSQL
 
-Environment: WSL2 (Ubuntu) on Windows
+Environment: WSL2 (Ubuntu)
 
 Package Manager: Bundler
 
@@ -74,11 +74,11 @@ GET /appointments/upcoming
 
 Returns only future appointments sorted from soonest to latest.
 
-This is implemented using:
+Implemented using:
 
-Custom ActiveRecord query (where("starts_at > ?", Time.current))
+Custom ActiveRecord query
 
-Ordering by starts_at
+Time-based filtering
 
 Collection routing in Rails
 
@@ -105,7 +105,7 @@ Run the server:
 rails server
 
 
-Your API will now be available at:
+Your API will be available at:
 
 http://localhost:3000
 
