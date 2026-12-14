@@ -71,7 +71,7 @@ Deletes an appointment.
 
 ---
 
-## ⭐ Custom (Senior-Level) Endpoint
+## ⭐ Custom Endpoint
 
 ### GET /appointments/upcoming
 
